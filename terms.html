@@ -1,0 +1,2832 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<meta name="builder" content="Stronglify">
+<link rel="icon" type="image/x-icon" href="https://media.stronglify.com/112/logo-v-ui-kit-1782328067.svg">
+<title>Terms and Conditions — Figma ↔ Vuetify Sync</title>
+<meta name="description" content="Terms and conditions of use for the website, waitlist, and Figma ↔ Vuetify Sync plugin.">
+<meta name="robots" content="index">
+<link rel="canonical" href="https://figmavuetify.com/terms.html"><style>
+:root {
+
+  --brand-900: #1867C0;
+  --brand-600: #1697F6;
+  --brand-400: #7BC6FF;
+  --brand-200: #AEDDFF;
+  --gradient-brand: linear-gradient(135deg, #1867C0 0%, #1697F6 50%, #7BC6FF 100%);
+
+
+  --figma-orange: #F24E1E;
+  --figma-purple: #A259FF;
+  --figma-blue: #1ABCFE;
+  --figma-green: #0ACF83;
+  --figma-accent: #A259FF;
+  --gradient-figma: linear-gradient(135deg, #F24E1E 0%, #A259FF 35%, #1ABCFE 65%, #0ACF83 100%);
+  --gradient-sync-track: linear-gradient(90deg, #F24E1E 0%, #A259FF 25%, #1ABCFE 50%, #1697F6 75%, #1867C0 100%);
+
+
+  --color-success: #12B76A;
+  --color-success-bg: rgba(18, 183, 106, 0.12);
+  --color-error: #F04438;
+  --color-error-bg: rgba(240, 68, 56, 0.12);
+
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 999px;
+
+
+  --font-ui: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+  --text-xs: 11px;
+  --text-sm: 12px;
+  --text-base: 14px;
+  --text-md: 16px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --text-3xl: 36px;
+  --text-4xl: 48px;
+
+
+  --container-max: 1120px;
+  --nav-height: 64px;
+
+
+  --transition-fast: 150ms ease;
+  --transition-base: 200ms ease;
+  --transition-slow: 250ms ease;
+}
+
+[data-theme="light"] {
+  --bg-app: #F4F7FB;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #FFFFFF;
+  --bg-muted: #EEF2F7;
+  --bg-code: #F8FAFC;
+  --border: #E4EAF2;
+  --border-strong: #CBD5E1;
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #5C6B7F;
+  --text-accessible-muted: #475569;
+  --shadow-soft: 0 4px 24px rgba(24, 103, 192, 0.08);
+  --shadow-card: 0 2px 12px rgba(15, 23, 42, 0.06);
+  --shadow-lg: 0 16px 48px rgba(15, 23, 42, 0.1);
+  --blob-color: rgba(22, 151, 246, 0.12);
+  --blob-color-2: rgba(123, 198, 255, 0.1);
+  --nav-bg: #FFFFFF;
+  --tok-tag: #1867C0;
+  --tok-attr: #B45309;
+  --tok-string: #059669;
+  --tok-keyword: #7C3AED;
+}
+
+[data-theme="dark"] {
+  --bg-app: #0B1220;
+  --bg-surface: #111827;
+  --bg-elevated: #1A2332;
+  --bg-muted: #1E293B;
+  --bg-code: #0F172A;
+  --border: #243044;
+  --border-strong: #334155;
+  --text-primary: #F1F5F9;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+  --shadow-soft: 0 4px 24px rgba(0, 0, 0, 0.35);
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.4);
+  --blob-color: rgba(22, 151, 246, 0.18);
+  --blob-color-2: rgba(123, 198, 255, 0.12);
+  --nav-bg: #111827;
+  --color-success-bg: rgba(18, 183, 106, 0.15);
+  --color-error-bg: rgba(240, 68, 56, 0.15);
+  --tok-tag: #7BC6FF;
+  --tok-attr: #FBBF24;
+  --tok-string: #34D399;
+  --tok-keyword: #A78BFA;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: var(--text-base);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-ui);
+  line-height: 1.6;
+  color: var(--text-primary);
+  background: var(--bg-app);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+a:not(.btn) {
+  color: var(--brand-900);
+  text-decoration: none;
+}
+
+a.btn {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.text-gradient {
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-brand-figma {
+  color: var(--text-primary);
+}
+
+.text-brand-vuetify {
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.section-label {
+  display: inline-block;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--brand-900);
+  margin-bottom: var(--space-3);
+}
+
+.section-title {
+  font-size: clamp(var(--text-xl), 4vw, var(--text-3xl));
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-4);
+}
+
+.section-desc {
+  font-size: var(--text-md);
+  color: var(--text-secondary);
+  max-width: 56ch;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-600);
+  outline-offset: 2px;
+}
+
+.page-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.page-bg__blob {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.35;
+}
+
+.page-bg__blob--1 {
+  width: 480px;
+  height: 480px;
+  top: -120px;
+  right: -80px;
+  background: var(--blob-color);
+}
+
+.page-bg__blob--2 {
+  width: 360px;
+  height: 360px;
+  bottom: 20%;
+  left: -100px;
+  background: var(--blob-color-2);
+}
+
+.page-bg__blob--3 {
+  width: 280px;
+  height: 280px;
+  top: 45%;
+  right: 15%;
+  background: var(--blob-color);
+}
+
+.container {
+  width: min(100% - var(--space-6), var(--container-max));
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: var(--space-8);
+}
+
+.section--tight {
+  padding-block: var(--space-7);
+}
+
+.section__header {
+  margin-bottom: var(--space-7);
+}
+
+.section__header--center {
+  text-align: center;
+}
+
+.section__header--center .section-desc {
+  margin-inline: auto;
+}
+
+.grid-2,
+.grid-3 {
+  display: grid;
+  gap: var(--space-5);
+}
+
+@media (min-width: 640px) {
+  .grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.hero {
+  padding-top: calc(var(--nav-height) + var(--space-8));
+  padding-bottom: var(--space-4);
+}
+
+.hero .container {
+  width: min(100% - var(--space-4), 1280px);
+}
+
+.hero + .section {
+  padding-top: var(--space-5);
+}
+
+.hero__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-5);
+}
+
+.hero__brands {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-4);
+}
+
+.hero__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2em;
+}
+
+.hero__brand--vuetify {
+  gap: 0.08em;
+}
+
+.hero__brand-icon {
+  flex-shrink: 0;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.hero__brand-icon--figma {
+  height: 1em;
+}
+
+.hero__brand-icon--vuetify {
+  height: 0.85em;
+}
+
+.hero__brand-name {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.hero__brand--vuetify .hero__brand-name {
+  color: var(--brand-900);
+}
+
+.hero__connector {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  font-size: 0.72em;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--text-secondary);
+  letter-spacing: 0;
+  user-select: none;
+}
+
+.hero__title-tagline {
+  display: block;
+  margin-top: var(--space-3);
+  color: var(--text-primary);
+}
+
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-3);
+  background: #D1FAE5;
+  color: #0B7B4B;
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  margin-bottom: var(--space-4);
+}
+
+.hero__badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-success);
+}
+
+.hero__title {
+  font-size: clamp(var(--text-2xl), 5vw, var(--text-4xl));
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: 0;
+}
+
+.hero__subtitle {
+  font-size: clamp(var(--text-lg), 3vw, var(--text-xl));
+  line-height: 1.55;
+  color: var(--text-secondary);
+  max-width: 52ch;
+  margin-inline: auto;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.hero-showcase {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-top: var(--space-2);
+}
+
+.waitlist-section {
+  padding-block: var(--space-9);
+}
+
+.waitlist-section__inner {
+  display: grid;
+  gap: var(--space-7);
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .waitlist-section__inner {
+    grid-template-columns: 1fr min(420px, 100%);
+  }
+}
+
+.footer__copy {
+  font-size: var(--text-sm);
+  color: var(--text-accessible-muted);
+}
+
+.footer {
+  padding-block: var(--space-6);
+  border-top: 1px solid var(--border);
+}
+
+.footer__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--text-accessible-muted);
+}
+
+.footer__links a {
+  color: var(--text-accessible-muted);
+}
+
+.footer__links a:hover {
+  color: var(--text-secondary);
+}
+
+@media (min-width: 640px) {
+  .footer__inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: var(--nav-height);
+  background: var(--nav-bg);
+  border-bottom: 1px solid var(--border);
+  transition: box-shadow var(--transition-base);
+}
+
+.nav.is-scrolled {
+  box-shadow: var(--shadow-soft);
+}
+
+.nav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  gap: var(--space-4);
+}
+
+.nav__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--text-primary);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: var(--text-md);
+}
+
+.nav__brand:hover {
+  text-decoration: none;
+}
+
+.nav__logo {
+  width: 28px;
+  height: auto;
+}
+
+.nav__links {
+  display: none;
+  align-items: center;
+  gap: var(--space-5);
+  list-style: none;
+}
+
+.nav__links a {
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.nav__links a:hover {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.lang-switch {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-accessible-muted);
+  text-decoration: none;
+}
+
+.lang-switch:hover {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.nav__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.nav__menu-btn {
+  display: none;
+}
+
+.nav__cta-short {
+  display: none;
+}
+
+.nav__mobile {
+  position: fixed;
+  top: var(--nav-height);
+  left: 0;
+  right: 0;
+  z-index: 99;
+  background: var(--nav-bg);
+  border-bottom: 1px solid var(--border);
+  padding: var(--space-3) var(--space-4) var(--space-4);
+  box-shadow: var(--shadow-soft);
+}
+
+.nav__mobile[hidden] {
+  display: none;
+}
+
+.nav__mobile-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.nav__mobile-links a {
+  display: block;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-size: var(--text-md);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.nav__mobile-links a:hover {
+  background: var(--bg-muted);
+  text-decoration: none;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: 1.4;
+  transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), opacity var(--transition-fast);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  text-decoration: none;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn--primary {
+  background: var(--brand-900);
+  color: #fff;
+}
+
+.btn--primary:hover:not(:disabled) {
+  background: var(--brand-600);
+}
+
+.btn--secondary {
+  background: var(--bg-muted);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+}
+
+.btn--secondary:hover:not(:disabled) {
+  background: var(--border);
+}
+
+.btn--lg {
+  padding: var(--space-3) var(--space-5);
+  font-size: var(--text-md);
+}
+
+.btn--icon {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: var(--radius-sm);
+  background: var(--bg-muted);
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.btn--icon:hover {
+  background: var(--border);
+  color: var(--text-primary);
+}
+
+.btn--full {
+  width: 100%;
+}
+
+.theme-toggle {
+  position: relative;
+  overflow: hidden;
+}
+
+.theme-toggle__icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 18px;
+  height: 18px;
+  transform: translate(-50%, -50%);
+  transition: opacity var(--transition-fast), transform var(--transition-slow);
+}
+
+[data-theme="light"] .theme-toggle__moon {
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.6) rotate(-90deg);
+  pointer-events: none;
+}
+
+[data-theme="dark"] .theme-toggle__sun {
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.6) rotate(90deg);
+  pointer-events: none;
+}
+
+[data-theme="light"] .theme-toggle__sun,
+[data-theme="dark"] .theme-toggle__moon {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1) rotate(0deg);
+}
+
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-card);
+  transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.card:hover {
+  border-color: var(--border-strong);
+}
+
+.card__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: var(--bg-muted);
+  color: var(--brand-600);
+  margin-bottom: var(--space-4);
+}
+
+.card__icon img {
+  display: block;
+}
+
+.card__title {
+  font-size: var(--text-md);
+  font-weight: 600;
+  margin-bottom: var(--space-2);
+}
+
+.card__desc {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.card--problem {
+  border-left: 3px solid var(--color-error);
+}
+
+.card--highlight {
+  background: linear-gradient(135deg, rgba(22, 151, 246, 0.06) 0%, rgba(123, 198, 255, 0.04) 100%);
+  border-color: rgba(22, 151, 246, 0.2);
+}
+
+.step {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.step__number {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  background: var(--brand-900);
+  color: #fff;
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.step__title {
+  font-weight: 600;
+  margin-bottom: var(--space-1);
+}
+
+.step__desc {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.proof-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  background: var(--bg-muted);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.badge svg {
+  color: var(--brand-600);
+}
+
+.workflow-demo {
+  margin: 0 auto var(--space-7);
+  max-width: 960px;
+}
+
+.workflow-demo__frame {
+  border-radius: var(--radius-xl);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+}
+
+.workflow-demo__media {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+
+.workflow-demo__caption {
+  margin-top: var(--space-3);
+  text-align: center;
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.hero-showcase__tabs {
+  display: inline-flex;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto var(--space-4);
+  padding: 3px;
+  background: var(--bg-muted);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+}
+
+.hero-showcase__tab {
+  flex: 1;
+  min-width: 0;
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-align: center;
+  color: var(--text-muted);
+  border-radius: calc(var(--radius-md) - 2px);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-family: inherit;
+  white-space: nowrap;
+  transition: color var(--transition-fast), background var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.hero-showcase__tab:hover:not(.is-active) {
+  color: var(--text-secondary);
+}
+
+.hero-showcase__tab:focus-visible {
+  outline: 2px solid var(--brand-600);
+  outline-offset: 1px;
+}
+
+.hero-showcase__tab.is-active {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-card);
+}
+
+.hero-showcase__frame {
+  border-radius: var(--radius-xl);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+}
+
+.hero-showcase__panel[hidden] {
+  display: none;
+}
+
+.hero-showcase__video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+
+.form-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-card);
+}
+
+.form-card--compact {
+  padding: var(--space-5);
+}
+
+.form-card__title {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  margin-bottom: var(--space-2);
+}
+
+.form-card--compact .form-card__title {
+  font-size: var(--text-lg);
+}
+
+.form-card__desc {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-5);
+  line-height: 1.5;
+}
+
+.form-card--compact .form-card__desc {
+  margin-bottom: var(--space-4);
+}
+
+.feedback-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  margin-bottom: var(--space-4);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--brand-600);
+  text-align: left;
+  border-radius: var(--radius-md);
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.feedback-toggle:hover {
+  background: var(--bg-muted);
+  color: var(--brand-900);
+}
+
+.feedback-toggle__icon {
+  flex-shrink: 0;
+  color: var(--brand-600);
+  transition: transform var(--transition-base);
+}
+
+.feedback-toggle[aria-expanded="true"] .feedback-toggle__icon {
+  transform: rotate(45deg);
+}
+
+.feedback-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--transition-slow);
+}
+
+.feedback-panel.is-open {
+  grid-template-rows: 1fr;
+}
+
+.feedback-panel__inner {
+  overflow: hidden;
+}
+
+.feedback-panel.is-open .feedback-panel__inner {
+  padding-bottom: var(--space-1);
+}
+
+.field--compact {
+  margin-bottom: var(--space-4);
+}
+
+.field__textarea--sm {
+  min-height: 80px;
+}
+
+.field {
+  margin-bottom: var(--space-4);
+}
+
+.field__label {
+  display: block;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  margin-bottom: var(--space-2);
+}
+
+.field__hint {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  margin-top: var(--space-1);
+}
+
+.field__input,
+.field__select,
+.field__textarea {
+  width: 100%;
+  padding: var(--space-3);
+  background: var(--bg-muted);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.field__input:focus,
+.field__select:focus,
+.field__textarea:focus {
+  outline: none;
+  border-color: var(--brand-600);
+  box-shadow: 0 0 0 3px rgba(22, 151, 246, 0.15);
+}
+
+.field__textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.field__input.is-error,
+.field__select.is-error {
+  border-color: var(--color-error);
+}
+
+.field__error {
+  font-size: var(--text-xs);
+  color: var(--color-error);
+  margin-top: var(--space-1);
+}
+
+.field-row {
+  display: grid;
+  gap: var(--space-4);
+}
+
+@media (min-width: 480px) {
+  .field-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.radio-pill {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.radio-pill input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.radio-pill span {
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.radio-pill input:checked + span {
+  background: var(--brand-900);
+  border-color: var(--brand-900);
+  color: #fff;
+}
+
+.radio-pill input:focus-visible + span {
+  outline: 2px solid var(--brand-600);
+  outline-offset: 2px;
+}
+
+.checkbox-field {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.checkbox-field input {
+  margin-top: 3px;
+  accent-color: var(--brand-900);
+  flex-shrink: 0;
+}
+
+.checkbox-field a {
+  color: var(--brand-600);
+  font-weight: 500;
+}
+
+.checkbox-field a:hover {
+  color: var(--brand-900);
+  text-decoration: underline;
+}
+
+.form-success {
+  text-align: center;
+  padding: var(--space-6) var(--space-4);
+}
+
+.form-success__icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto var(--space-4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.form-success__title {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  margin-bottom: var(--space-2);
+}
+
+.form-success__desc {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.form-success.is-hidden,
+.waitlist-form.is-hidden,
+#waitlist-form-wrap.is-hidden {
+  display: none;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.faq-item {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.faq-item__question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  font-size: var(--text-md);
+  font-weight: 600;
+  text-align: left;
+  color: var(--text-primary);
+  background: transparent;
+}
+
+.faq-item__icon {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  color: var(--text-muted);
+  transition: transform var(--transition-base);
+}
+
+.faq-item.is-open .faq-item__icon {
+  transform: rotate(180deg);
+}
+
+.faq-item__answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--transition-base);
+}
+
+.faq-item.is-open .faq-item__answer {
+  grid-template-rows: 1fr;
+}
+
+.faq-item__answer-inner {
+  overflow: hidden;
+}
+
+.faq-item__answer p {
+  padding: 0 var(--space-5) var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.highlight-box {
+  padding: var(--space-6);
+  border-radius: var(--radius-xl);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-soft);
+}
+
+.highlight-box__metric {
+  font-size: clamp(var(--text-3xl), 6vw, 56px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin-bottom: var(--space-2);
+}
+
+.highlight-box__metric span {
+  color: var(--brand-600);
+}
+
+.highlight-box__text {
+  font-size: var(--text-md);
+  color: var(--text-secondary);
+  max-width: 48ch;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes blobDrift1 {
+  0%, 100% { transform: translate(0, 0); }
+  33% { transform: translate(-20px, 12px); }
+  66% { transform: translate(12px, -8px); }
+}
+
+@keyframes blobDrift2 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(16px, -14px); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes checkPop {
+  0% { transform: scale(0); opacity: 0; }
+  60% { transform: scale(1.15); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.blob--1,
+.blob--2,
+.blob--3 {
+  animation: none;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.hero .reveal {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero .reveal:not(.is-visible) {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  .hero .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--border);
+  border-top-color: var(--brand-600);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+.check-icon {
+  animation: checkPop 0.4s ease forwards;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
+.legal-page {
+  padding-top: calc(var(--nav-height) + var(--space-7));
+  padding-bottom: var(--space-8);
+}
+
+.legal-page__header {
+  margin-bottom: var(--space-7);
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--border);
+}
+
+.legal-page__title {
+  font-size: clamp(var(--text-2xl), 4vw, var(--text-3xl));
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-3);
+}
+
+.legal-page__meta {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.legal-prose {
+  max-width: 72ch;
+  font-size: var(--text-sm);
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.legal-prose h2 {
+  font-size: var(--text-md);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-top: var(--space-6);
+  margin-bottom: var(--space-3);
+}
+
+.legal-prose p,
+.legal-prose ul {
+  margin-bottom: var(--space-4);
+}
+
+.legal-prose ul {
+  padding-left: var(--space-5);
+}
+
+.legal-prose li {
+  margin-bottom: var(--space-2);
+}
+
+.legal-prose a {
+  color: var(--brand-600);
+}
+
+.legal-prose strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.legal-table-wrap {
+  overflow-x: auto;
+  margin-bottom: var(--space-4);
+}
+
+.legal-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-xs);
+}
+
+.legal-table th,
+.legal-table td {
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.legal-table th {
+  background: var(--bg-muted);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.legal-table code {
+  font-size: var(--text-xs);
+}
+
+.legal-back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-5);
+  text-decoration: none;
+}
+
+.legal-back:hover {
+  color: var(--brand-600);
+  text-decoration: none;
+}
+
+@media (min-width: 768px) {
+  .nav__links {
+    display: flex;
+  }
+
+  .nav__menu-btn {
+    display: none;
+  }
+
+  .nav__mobile {
+    display: none !important;
+  }
+
+  .nav__cta-long {
+    display: inline;
+  }
+
+  .nav__cta-short {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --nav-height: 56px;
+  }
+
+  .container {
+    width: min(100% - var(--space-4), var(--container-max));
+  }
+
+  .section {
+    padding-block: var(--space-7);
+  }
+
+  .section--tight {
+    padding-block: var(--space-6);
+  }
+
+  .hero {
+    padding-top: calc(var(--nav-height) + var(--space-6));
+    padding-bottom: var(--space-3);
+  }
+
+  .hero .container {
+    width: min(100% - var(--space-3), 1280px);
+  }
+
+  .hero + .section {
+    padding-top: var(--space-4);
+  }
+
+  .hero__actions {
+    flex-direction: column;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero__brands {
+    gap: var(--space-2) var(--space-3);
+  }
+
+  .hero-showcase__tabs {
+    display: flex;
+    width: 100%;
+  }
+
+  .hero-showcase__tab {
+    font-size: var(--text-xs);
+    padding: var(--space-2) var(--space-3);
+  }
+
+  .nav__brand-text {
+    max-width: 9rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: var(--text-sm);
+  }
+
+  .nav__cta-long {
+    display: none !important;
+  }
+
+  .nav__cta-short {
+    display: inline !important;
+  }
+
+  .nav__menu-btn {
+    display: inline-flex;
+  }
+
+  .waitlist-section {
+    padding-block: var(--space-7);
+  }
+
+  .form-card--compact {
+    padding: var(--space-4);
+  }
+
+  .highlight-box {
+    padding: var(--space-5);
+  }
+
+  .legal-page {
+    padding-top: calc(var(--nav-height) + var(--space-5));
+    padding-bottom: var(--space-6);
+  }
+}
+
+@media (max-width: 479px) {
+  .nav__brand-text {
+    display: none;
+  }
+
+  .page-bg__blob--1 {
+    width: 280px;
+    height: 280px;
+  }
+
+  .page-bg__blob--2 {
+    width: 220px;
+    height: 220px;
+  }
+
+  .page-bg__blob--3 {
+    display: none;
+  }
+
+  .footer__links {
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .blob--1,
+  .blob--2,
+  .blob--3 {
+    animation: none;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none !important;
+  }
+
+  .cookie-banner,
+  .cookie-preferences {
+    animation: none;
+  }
+}
+
+body.cookie-banner-open {
+  padding-bottom: env(safe-area-inset-bottom, 0);
+}
+
+.cookie-banner,
+.cookie-preferences {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 200;
+  padding: var(--space-4);
+  padding-bottom: calc(var(--space-4) + env(safe-area-inset-bottom, 0));
+  animation: cookie-slide-up var(--transition-slow) ease;
+}
+
+@keyframes cookie-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cookie-banner__inner,
+.cookie-preferences__inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-5);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.cookie-preferences__inner {
+  max-width: 560px;
+}
+
+.cookie-banner__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.cookie-banner__content {
+  flex: 1 1 280px;
+  min-width: 0;
+}
+
+.cookie-banner__title {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-md);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.cookie-banner__text {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.cookie-banner__link {
+  color: var(--text-primary);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.cookie-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.cookie-preferences__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.cookie-preferences__row:last-of-type {
+  border-bottom: none;
+  margin-bottom: var(--space-4);
+}
+
+.cookie-preferences__label {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.cookie-preferences__hint {
+  margin: 0;
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.cookie-preferences__badge {
+  flex-shrink: 0;
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.cookie-toggle {
+  position: relative;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.cookie-toggle input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.cookie-toggle__track {
+  display: block;
+  width: 44px;
+  height: 24px;
+  background: var(--border-strong);
+  border-radius: var(--radius-full);
+  transition: background var(--transition-fast);
+}
+
+.cookie-toggle__track::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform var(--transition-fast);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+.cookie-toggle input:checked + .cookie-toggle__track {
+  background: var(--brand-900);
+}
+
+.cookie-toggle input:checked + .cookie-toggle__track::after {
+  transform: translateX(20px);
+}
+
+.cookie-toggle input:focus-visible + .cookie-toggle__track {
+  outline: 2px solid var(--brand-600);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  .cookie-banner__inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cookie-banner__actions {
+    flex-direction: column;
+  }
+
+  .cookie-banner__actions .btn {
+    width: 100%;
+  }
+}
+</style><script>
+window.dataLayer = window.dataLayer || [];
+function gtag() {
+  window.dataLayer.push(arguments);
+}
+window.gtag = gtag;
+
+gtag('consent', 'default', {
+  analytics_storage: 'denied',
+  ad_storage: 'denied',
+  ad_user_data: 'denied',
+  ad_personalization: 'denied',
+  wait_for_update: 500,
+});
+</script><meta name="robots" content="noindex"></head>
+<body>
+  <div class="page-bg" aria-hidden="true">
+  <div class="page-bg__blob page-bg__blob--1 blob--1"></div>
+  <div class="page-bg__blob page-bg__blob--2 blob--2"></div>
+  <div class="page-bg__blob page-bg__blob--3 blob--3"></div>
+</div>
+
+<nav class="nav" aria-label="Main navigation">
+  <div class="container nav__inner">
+    <a href="index.html" class="nav__brand">
+      <img src="https://media.stronglify.com/112/logo-v-ui-kit-1782328067.svg" alt="" class="nav__logo" width="28" height="24">
+      <span>Figma ↔ Vuetify Sync</span>
+    </a>
+    <div class="nav__actions">
+      <a href="/es/terminos.html" class="btn btn--icon lang-switch" hreflang="es" aria-label="Versión en español">ES</a>
+      <button type="button" class="btn btn--icon theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">
+        <svg class="theme-toggle__icon theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="theme-toggle__icon theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <a href="index.html#waitlist" class="btn btn--primary">Request access</a>
+    </div>
+  </div>
+</nav>
+
+<main class="legal-page">
+  <div class="container">
+    <a href="index.html" class="legal-back">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+      Back to home
+    </a>
+
+    <header class="legal-page__header">
+      <h1 class="legal-page__title">Terms and Conditions of Use</h1>
+      <p class="legal-page__meta">Last updated: June 24, 2026 · Figma ↔ Vuetify Sync</p>
+    </header>
+
+    <article class="legal-prose">
+      <p>
+          These Terms and Conditions of Use (the <strong>«Terms»</strong>) govern access to and use of the website, waitlist, and, when available, the <strong>Figma ↔ Vuetify Sync</strong> plugin (the <strong>«Service»</strong>), operated by <strong>Juan José Guzmán Cardona</strong>, based in <strong>Pereira, Risaralda, Colombia</strong>, with contact email <strong>juanjcardona13@gmail.com</strong> (the <strong>«Owner»</strong>).
+        </p>
+        <p>
+          By accessing the site, registering for the waitlist, or using the Service, you declare that you have read, understood, and accepted these Terms. If you do not agree, you must not use the Service.
+        </p>
+
+        <h2>1. Purpose of the Service</h2>
+        <p>
+          Figma ↔ Vuetify Sync is a plugin and ecosystem aimed at syncing designs created in Figma with Vuetify framework code in both directions, with high parity between design and code.
+        </p>
+        <p>
+          In the current phase, the Owner primarily offers: (a) an informational website; (b) a waitlist to receive launch news, early access, and related communications; and (c) limited or beta access to the plugin when the Owner enables it.
+        </p>
+        <p>
+          The Service is evolving. Features, pricing, availability, and scope may change without prior notice until definitive commercial launch.
+        </p>
+
+        <h2>2. Eligibility and registration</h2>
+        <p>To register for the waitlist or use the Service you must:</p>
+        <ul>
+          <li>Be of legal age under applicable law in your jurisdiction, or have authorization from your legal representative.</li>
+          <li>Provide truthful, accurate, and up-to-date information, especially your email address.</li>
+          <li>Not use false identities or third-party emails without authorization.</li>
+        </ul>
+        <p>
+          Waitlist registration does not guarantee immediate plugin access, specific commercial terms, or availability on a particular date.
+        </p>
+
+        <h2>3. Permitted use and restrictions</h2>
+        <p>You agree to use the Service lawfully and in accordance with these Terms. The following is prohibited:</p>
+        <ul>
+          <li>Using the Service for unlawful, fraudulent purposes or to violate third-party rights.</li>
+          <li>Attempting unauthorized access to systems, accounts, source code, infrastructure, or data of the Owner or other users.</li>
+          <li>Reverse engineering, decompiling, disassembling, copying, reproducing, or distributing the plugin, except where expressly permitted by applicable law.</li>
+          <li>Reselling, sublicensing, or commercially exploiting the Service without written authorization from the Owner.</li>
+          <li>Interfering with the operation, security, or integrity of the Service.</li>
+          <li>Sending offensive, defamatory, spam, or malware content through forms, feedback, or contact channels.</li>
+        </ul>
+
+        <h2>4. Waitlist and communications</h2>
+        <p>
+          By joining the waitlist, you authorize the Owner to send you communications related to the Service, including confirmations, beta invitations, surveys, product updates, and, where applicable, commercial information about the plugin or related products.
+        </p>
+        <p>
+          You may unsubscribe from promotional communications at any time via the link in emails or by writing to <strong>juanjcardona13@gmail.com</strong>. Unsubscribing from promotional communications does not necessarily imply immediate deletion of your registration unless you expressly request it under the <a href="privacy.html">Privacy Policy</a>.
+        </p>
+
+        <h2>5. Intellectual property</h2>
+        <p>
+          The website, plugin, its code, design, brand, documentation, text, graphics, interfaces, and other Service elements are property of the Owner or its licensors, and are protected by applicable intellectual property laws.
+        </p>
+        <p>
+          These Terms do not grant you any ownership rights over the Service, except a limited, revocable, non-exclusive, non-transferable license to use the plugin according to its purpose and applicable documentation.
+        </p>
+        <p>
+          <strong>Figma</strong> and <strong>Vuetify</strong> are trademarks of their respective owners. The Service is not affiliated with, sponsored by, or officially endorsed by Figma, Inc., Vuetify LLC, or third parties, unless expressly stated in writing. Any reference to third-party products is for descriptive purposes only.
+        </p>
+        <p>
+          You retain ownership of content you upload, paste, export, or generate through the Service (e.g., designs, snippets, or code). You grant the Owner a non-exclusive, limited, royalty-free license to process such content solely to provide the Service, improve it, and provide technical support.
+        </p>
+
+        <h2>6. Beta versions and availability</h2>
+        <p>
+          Beta, preview, or early access versions are provided <strong>«as is»</strong> and <strong>«as available»</strong>, may contain errors, interruptions, or substantial changes, and may be modified, suspended, or canceled at any time.
+        </p>
+        <p>
+          The Owner does not guarantee that the Service will be uninterrupted, error-free, compatible with all versions of Figma, Vuetify, browsers, or operating systems, or that it will achieve exact parity in all use cases.
+        </p>
+
+        <h2>7. Plans, pricing, and payments</h2>
+        <p>
+          Waitlist access may be free. When the Owner enables paid plans, their prices, billing frequency, taxes, payment methods, and refund conditions will be disclosed before purchase and will prevail over these Terms in case of conflict.
+        </p>
+        <p>
+          Unless otherwise stated, prices do not include taxes, bank fees, or third-party charges, which the user will bear when applicable.
+        </p>
+
+        <h2>8. Disclaimer and limitation of liability</h2>
+        <p>
+          To the maximum extent permitted by applicable law, the Owner shall not be liable for indirect, incidental, special, consequential damages, lost profits, data loss, lost business opportunities, or damages arising from use or inability to use the Service.
+        </p>
+        <p>
+          The user is responsible for reviewing, validating, and testing any code, design, or output generated by the Service before using it in production. The Service does not replace the professional judgment of developers, designers, or technical teams.
+        </p>
+        <p>
+          If any limitation cannot apply under mandatory law in your jurisdiction, the Owner's total liability shall be limited to the amount actually paid by you to the Owner for the Service during the twelve (12) months prior to the event giving rise to the claim, or one hundred US dollars (USD 100), whichever is greater, unless otherwise required by law.
+        </p>
+
+        <h2>9. Indemnity</h2>
+        <p>
+          You agree to indemnify and hold harmless the Owner, its collaborators, and providers from claims, losses, liabilities, costs, and expenses (including reasonable attorneys' fees) arising from your misuse of the Service, breach of these Terms, or violation of third-party rights.
+        </p>
+
+        <h2>10. Personal data protection</h2>
+        <p>
+          Processing of personal data collected through the site and waitlist is governed by the <a href="privacy.html">Privacy Policy</a>, which forms an integral part of the relationship between you and the Owner.
+        </p>
+        <p>
+          By registering, you confirm that you have read that policy and that the data provided is truthful.
+        </p>
+
+        <h2>11. Third-party links</h2>
+        <p>
+          The site may include links to third-party sites, tools, or services. The Owner does not control or accept responsibility for the content, policies, or practices of such third parties. Access is at your own risk.
+        </p>
+
+        <h2>12. Suspension and termination</h2>
+        <p>
+          The Owner may suspend or cancel your access to the Service, in whole or in part, without prior notice if you breach these Terms, if required for technical, legal, or security reasons, or if the Service is discontinued.
+        </p>
+        <p>
+          You may stop using the Service at any time and request deletion of your registration under the Privacy Policy.
+        </p>
+
+        <h2>13. Modifications</h2>
+        <p>
+          The Owner may modify these Terms at any time. The current version will be published on this page with the corresponding update date. Continued use of the Service after changes are published implies acceptance of the revised Terms, unless the law requires additional consent.
+        </p>
+
+        <h2>14. Governing law and jurisdiction</h2>
+        <p>
+          These Terms are governed by the laws of the <strong>Republic of Colombia</strong>, without prejudice to mandatory consumer protection rules that may apply based on your place of residence.
+        </p>
+        <p>
+          Any dispute arising from these Terms shall be submitted to the competent courts of <strong>Pereira, Risaralda, Colombia</strong>, unless mandatory law provides a different forum.
+        </p>
+
+        <h2>15. Contact</h2>
+        <p>
+          For inquiries about these Terms, write to <strong>juanjcardona13@gmail.com</strong> with the subject «Terms — Figma ↔ Vuetify Sync».
+        </p>
+    </article>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p style="font-size: var(--text-sm); color: var(--text-muted);">
+      © 2026 Figma ↔ Vuetify Sync. All rights reserved.
+    </p>
+    <nav class="footer__links" aria-label="Legal links">
+      <a href="terms.html">Terms and conditions</a>
+      <a href="privacy.html" aria-current="page">Privacy policy</a>
+      <a href="cookies.html">Cookie policy</a>
+      <a href="#" data-cookie-settings>Cookie settings</a>
+    </nav>
+  </div>
+</footer><script>
+const STRINGS = {
+  'theme.toggleToDark': {
+    en: 'Switch to dark mode',
+    es: 'Cambiar a modo oscuro',
+  },
+  'theme.toggleToLight': {
+    en: 'Switch to light mode',
+    es: 'Cambiar a modo claro',
+  },
+  'nav.openMenu': {
+    en: 'Open menu',
+    es: 'Abrir menú',
+  },
+  'nav.closeMenu': {
+    en: 'Close menu',
+    es: 'Cerrar menú',
+  },
+  'feedback.show': {
+    en: 'I want to send suggestions (optional)',
+    es: 'Quiero enviar sugerencias (opcional)',
+  },
+  'feedback.hide': {
+    en: 'Hide suggestions',
+    es: 'Ocultar sugerencias',
+  },
+  'form.emailInvalid': {
+    en: 'Enter a valid email address.',
+    es: 'Ingresa un correo electrónico válido.',
+  },
+  'form.submitting': {
+    en: 'Sending…',
+    es: 'Enviando…',
+  },
+  'form.submitError': {
+    en: 'Something went wrong. Please try again in a moment.',
+    es: 'Algo salió mal. Intenta de nuevo en un momento.',
+  },
+  'form.configError': {
+    en: 'Waitlist is temporarily unavailable. Please try again later.',
+    es: 'La lista de espera no está disponible temporalmente. Intenta más tarde.',
+  },
+  'consent.bannerTitle': {
+    en: 'We use cookies',
+    es: 'Usamos cookies',
+  },
+  'consent.bannerText': {
+    en: 'We use essential storage for your preferences and, with your consent, analytics tools (Google Analytics and Microsoft Clarity) to improve the site. ',
+    es: 'Usamos almacenamiento esencial para tus preferencias y, con tu consentimiento, herramientas de analítica (Google Analytics y Microsoft Clarity) para mejorar el sitio. ',
+  },
+  'consent.policyLink': {
+    en: 'Cookie policy',
+    es: 'Política de cookies',
+  },
+  'consent.accept': {
+    en: 'Accept all',
+    es: 'Aceptar todo',
+  },
+  'consent.reject': {
+    en: 'Reject non-essential',
+    es: 'Rechazar no esenciales',
+  },
+  'consent.settings': {
+    en: 'Configure',
+    es: 'Configurar',
+  },
+  'consent.prefsTitle': {
+    en: 'Cookie preferences',
+    es: 'Preferencias de cookies',
+  },
+  'consent.prefsDesc': {
+    en: 'Choose which optional technologies we may use. Essential storage is always active.',
+    es: 'Elige qué tecnologías opcionales podemos usar. El almacenamiento esencial siempre está activo.',
+  },
+  'consent.essentialTitle': {
+    en: 'Essential',
+    es: 'Esenciales',
+  },
+  'consent.essentialDesc': {
+    en: 'Theme preference and your cookie choice.',
+    es: 'Preferencia de tema y tu elección de cookies.',
+  },
+  'consent.analyticsTitle': {
+    en: 'Analytics',
+    es: 'Analítica',
+  },
+  'consent.analyticsDesc': {
+    en: 'Google Analytics and Microsoft Clarity to understand usage.',
+    es: 'Google Analytics y Microsoft Clarity para entender el uso del sitio.',
+  },
+  'consent.alwaysOn': {
+    en: 'Always on',
+    es: 'Siempre activo',
+  },
+  'consent.save': {
+    en: 'Save preferences',
+    es: 'Guardar preferencias',
+  },
+  'consent.cancel': {
+    en: 'Cancel',
+    es: 'Cancelar',
+  },
+  'consent.footerLink': {
+    en: 'Cookie settings',
+    es: 'Configurar cookies',
+  },
+};
+
+function getLang() {
+  const lang = document.documentElement.lang || 'en';
+  return lang.startsWith('es') ? 'es' : 'en';
+}
+
+function t(key) {
+  const entry = STRINGS[key];
+  if (!entry) return key;
+  const lang = getLang();
+  return entry[lang] || entry.en || key;
+}
+
+(function () {
+  const isLocal = ['localhost', '127.0.0.1'].includes(window.location.hostname);
+
+  window.FV_SYNC_CONFIG = {
+    waitlistApiUrl: isLocal
+      ? 'http:\/\/127.0.0.1:8787\/api\/waitlist'
+      : 'https:\/\/mini-server.juanjcardona13.workers.dev\/api\/waitlist',
+    gaMeasurementId: 'G-0Z95HTLDCN',
+    clarityProjectId: 'xc7ep8pf4j',
+    consentVersion: "1",
+  };
+})();
+
+(function () {
+  const CONSENT_KEY = 'fv-sync-consent';
+  let analyticsLoaded = false;
+
+  function getStoredConsent() {
+    try {
+      const raw = localStorage.getItem(CONSENT_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function hasAnalyticsConsent() {
+    const stored = getStoredConsent();
+    const version = window.FV_SYNC_CONFIG?.consentVersion ?? 1;
+    return stored?.version === version && stored?.analytics === true;
+  }
+
+  function injectScript(src) {
+    if (document.querySelector(`script[src="${src}"]`)) return;
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = src;
+    document.head.appendChild(script);
+  }
+
+  function loadGoogleAnalytics() {
+    const measurementId = window.FV_SYNC_CONFIG?.gaMeasurementId;
+    if (!measurementId) return;
+
+    injectScript(`https://www.googletagmanager.com/gtag/js?id=${measurementId}`);
+    gtag('js', new Date());
+    gtag('config', measurementId, { anonymize_ip: true });
+  }
+
+  function loadClarity() {
+    const projectId = window.FV_SYNC_CONFIG?.clarityProjectId;
+    if (!projectId || window.clarity) return;
+
+    (function (c, l, a, r, i, t, y) {
+      c[a] =
+        c[a] ||
+        function () {
+          (c[a].q = c[a].q || []).push(arguments);
+        };
+      t = l.createElement(r);
+      t.async = 1;
+      t.src = 'https://www.clarity.ms/tag/' + i;
+      y = l.getElementsByTagName(r)[0];
+      y.parentNode.insertBefore(t, y);
+    })(window, document, 'clarity', 'script', projectId);
+  }
+
+  function loadAnalytics() {
+    if (analyticsLoaded || !hasAnalyticsConsent()) return;
+    analyticsLoaded = true;
+
+    gtag('consent', 'update', {
+      analytics_storage: 'granted',
+    });
+
+    loadGoogleAnalytics();
+    loadClarity();
+  }
+
+  function trackEvent(name, params) {
+    if (!hasAnalyticsConsent() || typeof gtag !== 'function') return;
+    gtag('event', name, params || {});
+  }
+
+  window.FV_SYNC_ANALYTICS = {
+    hasAnalyticsConsent,
+    loadAnalytics,
+    trackEvent,
+  };
+})();
+
+(function () {
+  const CONSENT_KEY = 'fv-sync-consent';
+  const analytics = window.FV_SYNC_ANALYTICS;
+
+  function getConsentVersion() {
+    return window.FV_SYNC_CONFIG?.consentVersion ?? 1;
+  }
+
+  function getStoredConsent() {
+    try {
+      const raw = localStorage.getItem(CONSENT_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function saveConsent(analyticsGranted) {
+    localStorage.setItem(
+      CONSENT_KEY,
+      JSON.stringify({
+        analytics: analyticsGranted,
+        version: getConsentVersion(),
+        updatedAt: new Date().toISOString(),
+      }),
+    );
+  }
+
+  function hasValidStoredChoice() {
+    const stored = getStoredConsent();
+    return stored?.version === getConsentVersion();
+  }
+
+  function isSpanishSectionPath() {
+    return /^\/es(?:\/|$)/.test(window.location.pathname);
+  }
+
+  function resolveCookiePolicyHref() {
+    if (isSpanishSectionPath()) return 'cookies.html';
+    return document.documentElement.lang?.startsWith('es') ? '/es/cookies.html' : 'cookies.html';
+  }
+
+  function applyConsent(analyticsGranted) {
+    saveConsent(analyticsGranted);
+
+    if (analyticsGranted) {
+      gtag('consent', 'update', { analytics_storage: 'granted' });
+      analytics?.loadAnalytics();
+    } else {
+      gtag('consent', 'update', { analytics_storage: 'denied' });
+    }
+  }
+
+  function removeBanner() {
+    document.getElementById('cookie-banner')?.remove();
+    document.getElementById('cookie-preferences')?.remove();
+    document.body.classList.remove('cookie-banner-open');
+  }
+
+  function createBanner(showPreferences) {
+    removeBanner();
+
+    const isPrefs = showPreferences === true;
+    const policyHref = resolveCookiePolicyHref();
+
+    const wrapper = document.createElement('div');
+    wrapper.id = isPrefs ? 'cookie-preferences' : 'cookie-banner';
+    wrapper.className = isPrefs ? 'cookie-preferences' : 'cookie-banner';
+    wrapper.setAttribute('role', 'dialog');
+    wrapper.setAttribute('aria-modal', 'true');
+    wrapper.setAttribute('aria-labelledby', isPrefs ? 'cookie-prefs-title' : 'cookie-banner-title');
+
+    if (isPrefs) {
+      wrapper.innerHTML = `
+        <div class="cookie-banner__inner cookie-preferences__inner">
+          <h2 id="cookie-prefs-title" class="cookie-banner__title">${t('consent.prefsTitle')}</h2>
+          <p class="cookie-banner__text">${t('consent.prefsDesc')}</p>
+          <div class="cookie-preferences__row">
+            <div>
+              <p class="cookie-preferences__label">${t('consent.essentialTitle')}</p>
+              <p class="cookie-preferences__hint">${t('consent.essentialDesc')}</p>
+            </div>
+            <span class="cookie-preferences__badge">${t('consent.alwaysOn')}</span>
+          </div>
+          <div class="cookie-preferences__row">
+            <div>
+              <p class="cookie-preferences__label">${t('consent.analyticsTitle')}</p>
+              <p class="cookie-preferences__hint">${t('consent.analyticsDesc')}</p>
+            </div>
+            <label class="cookie-toggle">
+              <input type="checkbox" id="cookie-analytics-toggle" ${getStoredConsent()?.analytics ? 'checked' : ''}>
+              <span class="cookie-toggle__track" aria-hidden="true"></span>
+            </label>
+          </div>
+          <div class="cookie-banner__actions">
+            <button type="button" class="btn btn--ghost btn--sm" id="cookie-prefs-cancel">${t('consent.cancel')}</button>
+            <button type="button" class="btn btn--primary btn--sm" id="cookie-prefs-save">${t('consent.save')}</button>
+          </div>
+        </div>
+      `;
+    } else {
+      wrapper.innerHTML = `
+        <div class="cookie-banner__inner">
+          <div class="cookie-banner__content">
+            <h2 id="cookie-banner-title" class="cookie-banner__title">${t('consent.bannerTitle')}</h2>
+            <p class="cookie-banner__text">
+              ${t('consent.bannerText')}
+              <a href="${policyHref}" class="cookie-banner__link">${t('consent.policyLink')}</a>
+            </p>
+          </div>
+          <div class="cookie-banner__actions">
+            <button type="button" class="btn btn--ghost btn--sm" id="cookie-reject">${t('consent.reject')}</button>
+            <button type="button" class="btn btn--ghost btn--sm" id="cookie-settings">${t('consent.settings')}</button>
+            <button type="button" class="btn btn--primary btn--sm" id="cookie-accept">${t('consent.accept')}</button>
+          </div>
+        </div>
+      `;
+    }
+
+    document.body.appendChild(wrapper);
+    document.body.classList.add('cookie-banner-open');
+
+    if (isPrefs) {
+      document.getElementById('cookie-prefs-cancel')?.addEventListener('click', () => {
+        if (hasValidStoredChoice()) removeBanner();
+        else createBanner(false);
+      });
+      document.getElementById('cookie-prefs-save')?.addEventListener('click', () => {
+        const enabled = document.getElementById('cookie-analytics-toggle')?.checked === true;
+        applyConsent(enabled);
+        removeBanner();
+      });
+      document.getElementById('cookie-analytics-toggle')?.focus();
+    } else {
+      document.getElementById('cookie-accept')?.addEventListener('click', () => {
+        applyConsent(true);
+        removeBanner();
+      });
+      document.getElementById('cookie-reject')?.addEventListener('click', () => {
+        applyConsent(false);
+        removeBanner();
+      });
+      document.getElementById('cookie-settings')?.addEventListener('click', () => createBanner(true));
+      document.getElementById('cookie-accept')?.focus();
+    }
+  }
+
+  function openConsentSettings() {
+    createBanner(true);
+  }
+
+  function bindCookieSettingsLinks() {
+    document.querySelectorAll('[data-cookie-settings]').forEach((el) => {
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        openConsentSettings();
+      });
+    });
+  }
+
+  function initConsent() {
+    window.FV_SYNC = {
+      openConsentSettings,
+      trackEvent: (...args) => analytics?.trackEvent(...args),
+      hasAnalyticsConsent: () => analytics?.hasAnalyticsConsent() ?? false,
+    };
+
+    if (hasValidStoredChoice()) {
+      if (getStoredConsent()?.analytics) {
+        analytics?.loadAnalytics();
+      }
+    } else {
+      createBanner(false);
+    }
+
+    bindCookieSettingsLinks();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initConsent);
+  } else {
+    initConsent();
+  }
+})();
+
+
+
+
+const THEME_STORAGE_KEY = 'fv-sync-theme';
+const THEME_TRANSITION_MS = 450;
+
+function getPreferredTheme() {
+  const stored = localStorage.getItem(THEME_STORAGE_KEY);
+  if (stored === 'light' || stored === 'dark') return stored;
+  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+}
+
+function prefersReducedMotion() {
+  return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+function applyTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+  localStorage.setItem(THEME_STORAGE_KEY, theme);
+
+  const toggle = document.querySelector('.theme-toggle');
+  if (toggle) {
+    toggle.setAttribute(
+      'aria-label',
+      theme === 'dark' ? t('theme.toggleToLight') : t('theme.toggleToDark'),
+    );
+  }
+}
+
+function getClickOrigin(event) {
+  if (event?.clientX != null && event?.clientY != null) {
+    return { x: event.clientX, y: event.clientY };
+  }
+
+  const toggle = document.querySelector('.theme-toggle');
+  if (toggle) {
+    const rect = toggle.getBoundingClientRect();
+    return {
+      x: rect.left + rect.width / 2,
+      y: rect.top + rect.height / 2,
+    };
+  }
+
+  return { x: window.innerWidth / 2, y: window.innerHeight / 2 };
+}
+
+function circularThemeTransition(theme, origin) {
+  const { x, y } = origin;
+  const endRadius = Math.hypot(
+    Math.max(x, window.innerWidth - x),
+    Math.max(y, window.innerHeight - y),
+  );
+
+  if (!document.startViewTransition || prefersReducedMotion()) {
+    applyTheme(theme);
+    return;
+  }
+
+  const transition = document.startViewTransition(() => {
+    applyTheme(theme);
+  });
+
+  transition.ready.then(() => {
+    document.documentElement.animate(
+      {
+        clipPath: [
+          `circle(0px at ${x}px ${y}px)`,
+          `circle(${endRadius}px at ${x}px ${y}px)`,
+        ],
+      },
+      {
+        duration: THEME_TRANSITION_MS,
+        easing: 'ease-in-out',
+        pseudoElement: '::view-transition-new(root)',
+      },
+    );
+  });
+}
+
+function initTheme() {
+  applyTheme(getPreferredTheme());
+}
+
+function toggleTheme(event) {
+  const current = document.documentElement.getAttribute('data-theme') || 'light';
+  const next = current === 'light' ? 'dark' : 'light';
+  circularThemeTransition(next, getClickOrigin(event));
+}
+
+
+
+
+function initNav() {
+  const nav = document.querySelector('.nav');
+  if (!nav) return;
+
+  const onScroll = () => {
+    nav.classList.toggle('is-scrolled', window.scrollY > 8);
+  };
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+}
+
+function initMobileNav() {
+  const btn = document.getElementById('nav-menu-btn');
+  const menu = document.getElementById('nav-mobile');
+  if (!btn || !menu) return;
+
+  const close = () => {
+    menu.hidden = true;
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-label', t('nav.openMenu'));
+  };
+
+  btn.addEventListener('click', () => {
+    const isOpen = btn.getAttribute('aria-expanded') === 'true';
+    if (isOpen) {
+      close();
+    } else {
+      menu.hidden = false;
+      btn.setAttribute('aria-expanded', 'true');
+      btn.setAttribute('aria-label', t('nav.closeMenu'));
+    }
+  });
+
+  menu.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', close);
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') close();
+  });
+}
+
+function initReveal() {
+  const items = document.querySelectorAll('.reveal');
+  if (!items.length) return;
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: '0px 0px -40px 0px' },
+  );
+
+  items.forEach((el) => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight && rect.bottom > 0) {
+      el.classList.add('is-visible');
+    } else {
+      observer.observe(el);
+    }
+  });
+}
+
+function initFaq() {
+  document.querySelectorAll('.faq-item__question').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('is-open');
+
+      document.querySelectorAll('.faq-item.is-open').forEach((openItem) => {
+        openItem.classList.remove('is-open');
+        openItem.querySelector('.faq-item__question')?.setAttribute('aria-expanded', 'false');
+      });
+
+      if (!isOpen) {
+        item.classList.add('is-open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+}
+
+function isValidEmail(email) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+}
+
+function initFeedbackToggle() {
+  const toggle = document.getElementById('feedback-toggle');
+  const panel = document.getElementById('feedback-panel');
+  const label = toggle?.querySelector('.feedback-toggle__label');
+  if (!toggle || !panel || !label) return;
+
+  toggle.addEventListener('click', () => {
+    const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!isOpen));
+
+    if (isOpen) {
+      panel.classList.remove('is-open');
+      panel.hidden = true;
+      label.textContent = t('feedback.show');
+    } else {
+      panel.hidden = false;
+      requestAnimationFrame(() => panel.classList.add('is-open'));
+      label.textContent = t('feedback.hide');
+      panel.querySelector('#feedback')?.focus();
+    }
+  });
+}
+
+function initWaitlistForm() {
+  const form = document.getElementById('waitlist-form');
+  const success = document.getElementById('form-success');
+  if (!form || !success) return;
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const emailInput = form.querySelector('#email');
+    const consentInput = form.querySelector('#consent');
+    const submitBtn = form.querySelector('[type="submit"]');
+    const errorEl = form.querySelector('#email-error');
+
+    errorEl.textContent = '';
+    emailInput.classList.remove('is-error');
+
+    if (!isValidEmail(emailInput.value.trim())) {
+      emailInput.classList.add('is-error');
+      errorEl.textContent = t('form.emailInvalid');
+      emailInput.focus();
+      return;
+    }
+
+    if (!consentInput.checked) {
+      consentInput.focus();
+      return;
+    }
+
+    const payload = {
+      email: emailInput.value.trim(),
+      feedback: form.querySelector('#feedback')?.value.trim() || '',
+      submittedAt: new Date().toISOString(),
+    };
+
+    const apiUrl = window.FV_SYNC_CONFIG?.waitlistApiUrl;
+    if (!apiUrl) {
+      errorEl.textContent = t('form.configError');
+      return;
+    }
+
+    submitBtn.disabled = true;
+    const originalText = submitBtn.innerHTML;
+    submitBtn.innerHTML = `<span class="spinner"></span> ${t('form.submitting')}`;
+
+    try {
+      const res = await fetch(apiUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+
+      const data = await res.json().catch(() => ({}));
+
+      if (!res.ok) {
+        throw new Error(data.error || t('form.submitError'));
+      }
+
+      const formWrap = document.getElementById('waitlist-form-wrap');
+      formWrap?.classList.add('is-hidden');
+      success.classList.remove('is-hidden');
+      window.FV_SYNC?.trackEvent?.('waitlist_signup', { method: 'form' });
+    } catch (err) {
+      errorEl.textContent = err instanceof Error ? err.message : t('form.submitError');
+      emailInput.classList.add('is-error');
+      emailInput.focus();
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalText;
+    }
+  });
+}
+
+function ensureHeroVideoSource(video) {
+  if (!video) return;
+  const srcUrl = video.dataset.videoSrc;
+  if (!srcUrl || video.dataset.videoLoaded === 'true') return;
+
+  let source = video.querySelector('source');
+  if (!source) {
+    source = document.createElement('source');
+    source.type = 'video/mp4';
+    video.appendChild(source);
+  }
+
+  if (!source.getAttribute('src')) {
+    source.src = srcUrl;
+    video.load();
+    video.dataset.videoLoaded = 'true';
+  }
+}
+
+function initLazyVideos() {
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const videos = document.querySelectorAll('video.lazy-video');
+  if (!videos.length) return;
+
+  const loadAndPlay = (video) => {
+    if (!video || video.dataset.lazyPlayed === 'true') return;
+    video.dataset.lazyPlayed = 'true';
+    if (reducedMotion) return;
+    const playPromise = video.play();
+    if (playPromise?.catch) playPromise.catch(() => {});
+  };
+
+  if (!('IntersectionObserver' in window)) {
+    videos.forEach((video) => loadAndPlay(video));
+    return;
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        loadAndPlay(entry.target);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: '200px 0px', threshold: 0.1 });
+
+  videos.forEach((video) => observer.observe(video));
+}
+
+function initHeroShowcase() {
+  const showcase = document.getElementById('hero-showcase');
+  if (!showcase) return;
+
+  const tablist = showcase.querySelector('.hero-showcase__tabs');
+  const tabs = tablist?.querySelectorAll('[role="tab"]');
+  const panels = showcase.querySelectorAll('.hero-showcase__panel');
+  if (!tablist || !tabs?.length || !panels.length) return;
+
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const syncPanelMedia = (panel, isActive) => {
+    const video = panel.querySelector('.hero-showcase__video');
+    if (!video) return;
+
+    if (!isActive) {
+      video.pause();
+      video.currentTime = 0;
+      return;
+    }
+
+    ensureHeroVideoSource(video);
+
+    if (reducedMotion) {
+      video.pause();
+      return;
+    }
+
+    const playPromise = video.play();
+    if (playPromise?.catch) {
+      playPromise.catch(() => {});
+    }
+  };
+
+  const activateTab = (tab) => {
+    const targetId = tab.getAttribute('aria-controls');
+
+    tabs.forEach((t) => {
+      const isActive = t === tab;
+      t.classList.toggle('is-active', isActive);
+      t.setAttribute('aria-selected', String(isActive));
+      t.tabIndex = isActive ? 0 : -1;
+    });
+
+    panels.forEach((panel) => {
+      const isActive = panel.id === targetId;
+      panel.classList.toggle('is-active', isActive);
+      panel.hidden = !isActive;
+      syncPanelMedia(panel, isActive);
+    });
+  };
+
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => activateTab(tab));
+  });
+
+  tablist.addEventListener('keydown', (e) => {
+    const currentIndex = [...tabs].findIndex((t) => t.classList.contains('is-active'));
+    let nextIndex = currentIndex;
+
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+      nextIndex = (currentIndex + 1) % tabs.length;
+    } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+      nextIndex = (currentIndex - 1 + tabs.length) % tabs.length;
+    } else {
+      return;
+    }
+
+    e.preventDefault();
+    activateTab(tabs[nextIndex]);
+    tabs[nextIndex].focus();
+  });
+
+  const activePanel = showcase.querySelector('.hero-showcase__panel.is-active');
+  if (activePanel) syncPanelMedia(activePanel, true);
+}
+
+function initThemeToggle() {
+  initTheme();
+  document.querySelector('#theme-toggle')?.addEventListener('click', (e) => toggleTheme(e));
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  initThemeToggle();
+  initNav();
+  initMobileNav();
+  initReveal();
+  initHeroShowcase();
+  initFaq();
+  initFeedbackToggle();
+  initWaitlistForm();
+  initLazyVideos();
+});
+</script></body>
+</html>
