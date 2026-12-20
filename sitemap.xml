@@ -1,9 +1,15 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://figmavuetify.com/</loc>
-    <lastmod>2026-09-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-</urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <sitemap>
+        <loc>https://figmavuetify.com/sitemap-index.xml</loc>
+    </sitemap>
+    <sitemap>
+        <loc>https://figmavuetify.com/legal-en-sitemap.xml</loc>
+    </sitemap>
+    <sitemap>
+        <loc>https://figmavuetify.com/es/sitemap.xml</loc>
+    </sitemap>
+    <sitemap>
+        <loc>https://figmavuetify.com/es/legal-es-sitemap.xml</loc>
+    </sitemap>
+</sitemapindex>
